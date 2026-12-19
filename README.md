@@ -1,5 +1,7 @@
 # Low-Cost Dual-Arm Flying Probe PCB Tester
 
+[Open the live simulation](https://flying-probe-pcb-tester.vercel.app/)
+
 Explore the tester in 3D and watch two rigid probes check continuity across a PCB trace. The model includes 39 selectable parts and assemblies, from the camera mount to the crank under the tray.
 
 ## Try the simulation
@@ -23,3 +25,7 @@ Open [public/index.html](public/index.html) in a browser with its sibling files 
 - **public/software-renderer.js** handles 3D rendering when WebGL is unavailable.
 - **public/vendor/** contains Three.js r160 and its [MIT license](public/vendor/THREE-LICENSE.txt).
 - **vercel.json** tells Vercel to serve the static files in `public/`.
+
+## Deploy to Vercel
+
+Sign in to the Vercel CLI with project access. Run `vercel link --project flying-probe-pcb-tester` in the repository root, then run `vercel --prod` to publish the current files.
